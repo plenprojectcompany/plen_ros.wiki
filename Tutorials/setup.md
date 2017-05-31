@@ -1,6 +1,8 @@
 
 ## Install ROS
-Please check [this page](http://wiki.ros.org/Documentation) and install ROS to your PC that is installed ubuntu.
+Please check [this page](http://wiki.ros.org/Documentation) and install ROS to your PC that is installed Ubuntu.
+
+\* The distribution of ROS on PLEN2 is **ROS Indigo Igloo** so that you should choice that when you install ROS.
 
 ### Create a Workspace
 Please create a working directory to develop with ROS.
